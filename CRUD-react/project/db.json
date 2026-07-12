@@ -1,0 +1,14 @@
+{
+  "Students": [
+    {
+      "id": "1",
+      "name": "Tamil",
+      "course": "Aids"
+    },
+    {
+      "id": "2",
+      "name": "dhiva",
+      "course": "aiml"
+    }
+  ]
+}
